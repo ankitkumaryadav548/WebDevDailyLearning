@@ -1,11 +1,13 @@
 
 // import Counter from './Counter'
-import FormHandler from './FormHandler'
+// import FormHandler from './FormHandler'
+import Snapsort from './StateSnapSort'
 function App() {
   return (
     <>
      {/* <Counter/> */}
-     <FormHandler/>
+     {/* <FormHandler/> */}
+     <Snapsort/>
     </>
   )
 }
