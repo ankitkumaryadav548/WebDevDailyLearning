@@ -4,8 +4,8 @@
 // import FormHandle from './formHandling'
 // import EventHandle from './EventHandling'
 // import HandleLogin from './loginHandling'
-// import ZodVal from './ZodValidation'
-import ControlledComponent from './ControlledComponent'
+import ZodVal from './ZodValidation'
+// import ControlledComponent from './ControlledComponent'
 function App() {
 
   return (
@@ -14,8 +14,8 @@ function App() {
       {/* <EventHandle/> */}
       
       {/* <HandleLogin/> */}
-      {/* <ZodVal/> */}
-      <ControlledComponent/>
+      <ZodVal/>
+      {/* <ControlledComponent/> */}
     </>
   )
 }

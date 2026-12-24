@@ -261,3 +261,94 @@ const ZodVal = () => {
 };
 
 export default ZodVal;
+
+// import { useState } from "react"
+// import {z} from "zod"
+
+// //userSchema
+// const studentSchema = z.object({
+//     name:z.string("Enter name")
+//         .min(3) 
+//         .trim(),
+//     age:z.number() , 
+//     email:z.email(),
+//     password:z.string()
+//         .min(8,"Enter password") 
+
+// })
+
+// const ZodVal = () => {
+//     const [data , setData] = useState({
+//         name:"",
+//         email:"",
+//         age:"",
+//         password:""
+//     })
+//     const [message , setMessage] = useState()
+
+//     const handleChange = (e) => {
+//         const {name , value} = e.target
+//         setData((PreData)=>({
+//             ...PreData,
+//             [name]:value 
+//         }))
+//     }
+
+//     const handleSubmit = (e) => {
+//         e.PreventDefault()
+
+//         const result = studentSchema.safeParse(data);
+//         if(!result) throw new Error("Error")
+//         setMessage("form is submitted!")
+//     }
+//     return(
+//         <>
+//         <h1>This is registration form</h1>
+//             <form onSubmit={handleSubmit}>
+//                 <div>
+//                     <input
+//                     type="name"
+//                     name="name"
+//                     value={data.name}
+//                     placeholder="Enter name"
+//                     onChange={handleChange}
+//                     />
+//                 </div>
+//                 <div>
+//                     <input
+//                     type="email"
+//                     name="email"
+//                     value={data.email}
+//                     placeholder="Enter email"
+//                     onChange={handleChange}
+//                     />
+//                 </div>
+//                 <div>
+//                     <input
+//                     type="number"
+//                     name="age"
+//                     value={data.age}
+//                     placeholder="Enter age"
+//                     onChange={handleChange}
+//                     />
+//                 </div>
+//                 <div>
+//                     <input
+//                     type="text"
+//                     name="password"
+//                     value={data.password}
+//                     placeholder="Enter password"
+//                     onChange={handleChange}
+//                     />
+//                 </div>
+//                 <button type="submit">Submit</button>
+//             </form>
+//         <h1>message: {message}</h1>
+//         </>
+//     )
+// }
+
+// export default ZodVal ; 
+
+
+

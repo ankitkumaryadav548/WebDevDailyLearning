@@ -1,41 +1,43 @@
 
-import { useEffect, useState } from "react";
+// import { useEffect, useState } from "react";
 
-const FetchAPI = () => {
-    const [user , setUser] = useState([]);
-    useEffect(()=>{    // useEffect is used to rerendering
-        fetch("https://jsonplaceholder.typicode.com/users")
-            .then(response => {
-                if(!response.ok)  throw new Error("data is not fetch")
-                else return response.json();
-            })
-            .then(data => {
-                setUser(data);
-            })
-            .catch(error => {
-                console.log(error.message)
-            })
-    },[])  // if here [] arraw will remove then it will run infinite time 
-    return(
-        <>
-        <h1>Fetch data</h1>
-        <div>
-            {
-                user.map((item) => (
-                    
-                    <div key = {item.id}>
-                        <h2>{item.name}</h2>
-                        <h2>{item.email}</h2>
-                        </div>
-                    
-                ))
-            }
-        </div>
-        </>
-    )
-}
+import { useEffect, useState } from "react"
 
-export default FetchAPI ; 
+// const FetchAPI = () => {
+//     const [user , setUser] = useState([]);
+//     useEffect(()=>{    // useEffect is used for rerendering
+//         fetch("https://jsonplaceholder.typicode.com/users")
+//             .then(response => {
+//                 if(!response.ok)  throw new Error("data is not fetch")
+//                 else return response.json();
+//             })
+//             .then(data => {
+//                 setUser(data);
+//             })
+//             .catch(error => {
+//                 console.log(error.message)
+//             })
+//     },[])  // if here [] arraw will remove then it will run infinite time 
+//     return(
+//         <>
+//         <h1>Fetch data</h1>
+//         <div>
+//             {
+//                 user.map((item) => (
+                    
+//                     <div key = {item.id}>
+//                         <h2>{item.name}</h2>
+//                         <h2>{item.email}</h2>
+//                         </div>
+                    
+//                 ))
+//             }
+//         </div>
+//         </>
+//     )
+// }
+
+// export default FetchAPI ; 
 
 // // alternate of fetch is axios 
 // // both fetch and axios are used to fetch/retrive data 
@@ -138,14 +140,14 @@ export default FetchAPI ;
 // import { useEffect, useState } from "react";
 
 // function FetchUsers() {
-//     const [users, setUsers] = useState([]);
+//     const [users, setUsers] = useState([]);                                      
 
 //     useEffect(() => {
 //         async function getUsers() {
 //             try {
 //                 const response = await fetch(
 //                     "https://jsonplaceholder.typicode.com/users"
-//                 );
+//                 )
 
 //                 if (!response.ok) {
 //                     throw new Error("Failed to fetch users");
@@ -179,6 +181,48 @@ export default FetchAPI ;
 //         </div>
 //     );
 // }
+
+const FetchAPI = ()=>{
+    const [users , setUsers] = useState([])
+    const [loading , setLoading] = useState("true")
+    const [error , setUser] = useState("");
+    useEffect(()=>{
+       const getUser = async ()=>{
+            try{
+                const response = await fetch("https://jsonplaceholder.typicode.com/users");
+                if(!response.ok) throw new Error("data fetching is failed")
+                    const result = await response.json();
+                setUsers(result);
+            }
+            catch(err) {
+                console.log(err.message) 
+            }
+            finally{
+                setLoading(false)
+            }
+            
+        }
+        getUser()
+    },[])
+    if(loading) return <h1>Loading...</h1>
+    if(error) return {error};
+    if(users.length == 0) return <h1>No users is found</h1>
+    return(
+        <>
+        <h1>Data Fetching...</h1>
+        <div>
+            {users.map((items)=>(
+                <div key={items.id}>
+                    {items.name}
+                    {items.address.street}
+                    {items.email}
+                    </div>
+            ))}
+        </div>
+        </>
+    )
+}
+export default FetchAPI
 
 // export default FetchUsers;
 

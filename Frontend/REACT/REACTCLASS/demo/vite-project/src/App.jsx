@@ -97,10 +97,10 @@
 // import Form from './Form';
 // import FormHandle from './FormHandle';
 // import ZodVal from './ZodVal';
-// import FetchAPI from "./FetchAPI";
+import FetchAPI from "./FetchAPI";
 // import FetchAPE from "./FetchAPI";
 // import AXIOS from "./AXIOS";
-import Loading from "./Loading";
+// import Loading from "./Loading";
 // import Card from './Card';
 // import  Events  from './Events';
 const App = () => {
@@ -142,11 +142,11 @@ const App = () => {
       {/* <Form/>
       <FormHandle/> */}
       {/* <ZodVal/> */}
-      {/* <FetchAPI/> */}
+      <FetchAPI/>
       {/* <FetchAPE/> */}
       {/* <AXIOS/> */}
       {/* <Loading/> */}
-      <Loading></Loading>
+      {/* <Loading></Loading> */}
     
 
       {/* <h2>Hi, Everyone</h2>
