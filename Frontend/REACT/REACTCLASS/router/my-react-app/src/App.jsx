@@ -1,54 +1,54 @@
-// import {
-//     BrowserRouter,
-//     Routes,
-//     Route
-// } from "react-router-dom";
-// // import Navbar from "./Navbar";
-// import Home from "./Home";
-// import Login from "./Login";
-// import Contact from "./Contact";
-// import About from "./About";
+import {
+    BrowserRouter,
+    Routes,
+    Route
+} from "react-router-dom";
+// import Navbar from "./Navbar";
+import Home from "./Home";
+import Login from "./Login";
+import Contact from "./Contact";
+import About from "./About";
 
-// function App() {
+function App() {
 
-//     return (
+    return (
 
-//         <BrowserRouter>
+        <BrowserRouter>
 
-//             <Routes>
+            <Routes>
 
-//                 <Route
-//                     path="/"
-//                     element={<Home />}
-//                 />
+                <Route
+                    path="/"
+                    element={<Home />}
+                />
 
-//                 <Route
-//                     path="/login"
-//                     element={<Login />}
-//                 />
+                <Route
+                    path="/login"
+                    element={<Login />}
+                />
 
-//                 <Route
-//                     path="/Contact"
-//                     element={<Contact />}
-//                 />
-//                 <Route
-//                     path="/About"
-//                     element={<About />}
-//                 />
-//                 {/* <Route
-//                     path="/Navbar"
-//                     element={<Navbar />}
-//                 /> */}
+                <Route
+                    path="/Contact"
+                    element={<Contact />}
+                />
+                <Route
+                    path="/About"
+                    element={<About />}
+                />
+                {/* <Route
+                    path="/Navbar"
+                    element={<Navbar />}
+                /> */}
 
-//             </Routes>
+            </Routes>
 
-//         </BrowserRouter>
+        </BrowserRouter>
 
-//     );
+    );
 
-// }
+}
 
-// export default App;
+export default App;
 
 // // Component      	Responsibility
 // // BrowserRouter	  Provides browser-based routing context
@@ -98,21 +98,21 @@
 
 
 
-import { BrowserRouter, Routes, Route } from "react-router-dom";
+// import { BrowserRouter, Routes, Route } from "react-router-dom";
 
-import Home from "./Home";
-import Products from "./Products";
+// import Home from "./Home";
+// import Products from "./Products";
 
-function App() {
-    return (
-        <BrowserRouter>
-            <Routes>
-                <Route path="/" element={<Home />} />
+// function App() {
+//     return (
+//         <BrowserRouter>
+//             <Routes>
+//                 <Route path="/" element={<Home />} />
 
-                <Route path="/products" element={<Products />} />
-            </Routes>
-        </BrowserRouter>
-    );
-}
+//                 <Route path="/products" element={<Products />} />
+//             </Routes>
+//         </BrowserRouter>
+//     );
+// }
 
-export default App;
+// export default App;

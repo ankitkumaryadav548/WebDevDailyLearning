@@ -1,23 +1,27 @@
 
-// import { Link } from "react-router-dom";
+import { Link } from "react-router-dom";
 
-// function Home() {
-//     return (
-//         <div>
-//             <h1>Home Page</h1>
+function Home() {
+    return (
+        <div>
+            <h1>Home Page</h1>
 
-//             <Link to="/login">Login</Link>
-//             <br />
+            {/* navigation between application views */}
 
-//             <Link to="/Contact">Contact</Link>
-//             <br />
 
-//             <Link to="/About">About</Link>
-//         </div>
-//     );
-// }
+            <Link to="/login">Login</Link>
+            <br />
 
-// export default Home;
+            <Link to="/Contact">Contact</Link>
+            <br />
+
+            <Link to="/About">About</Link>
+            
+        </div>
+    );
+}
+
+export default Home;
 
 // import { Link } from "react-router-dom";
 
@@ -50,24 +54,24 @@
 
 
 
-import { Link } from "react-router-dom";
+// import { Link } from "react-router-dom";
 
-function Home() {
-    return (
-        <div>
-            <h1>Home Page</h1>
+// function Home() {
+//     return (
+//         <div>
+//             <h1>Home Page</h1>
 
-            <Link to="/products?category=mobile&page=1">
-                Mobile Products
-            </Link>
+//             <Link to="/products?category=mobile&page=1">
+//                 Mobile Products
+//             </Link>
 
-            <br />
+//             <br />
 
-            <Link to="/products?category=laptop&page=2">
-                Laptop Products
-            </Link>
-        </div>
-    );
-}
+//             <Link to="/products?category=laptop&page=2">
+//                 Laptop Products
+//             </Link>
+//         </div>
+//     );
+// }
 
-export default Home;
+// export default Home;
