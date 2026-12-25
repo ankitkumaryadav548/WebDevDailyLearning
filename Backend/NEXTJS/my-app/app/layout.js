@@ -16,7 +16,7 @@ export default function RootLayout({children}) {
      {/* //lang="en" tells the browser and accessibility tools:
                     //"The content of this website is primarily English." */}
     
-      <body className="min-h-full flex flex-col">
+      <body>
         {/* <Navbar> </Navbar> //same   */}
         <Navbar/>  
         {/* React sees this as: "Render the component called Navbar." */}
@@ -30,6 +30,23 @@ export default function RootLayout({children}) {
     </html>
   );
 }
+
+// import Footer from "./component/Footer";
+// import Navbar from "./component/navbar";
+
+// export default function RootLayout({ children }) {
+//   return (
+//     <html lang="en">
+//       <body>
+//         <Navbar />
+
+//         {children}
+
+//         <Footer />
+//       </body>
+//     </html>
+//   );
+// }
 
 // import Footer from "./component/Footer";
 // import Navbar from "./component/navbar";
